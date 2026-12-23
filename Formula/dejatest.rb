@@ -24,7 +24,7 @@ class Dejatest < Formula
 
     on_intel do
       url "https://github.com/yakshaverdev/dejatest/releases/download/v0.1.0/dejatest-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8c35cc0364045393eb787b0dbb216bdbbab94f4518895bd2ebc590fc273dd1d"
+      sha256 "8c35cc0364045393eb787b0dbb216bdbbab94f04518895bd2ebc590fc273dd1d"
     end
   end
 
