@@ -1,30 +1,28 @@
 class Dejatest < Formula
   desc "Skip test runs that already happened on identical code"
   homepage "https://github.com/yakshaverdev/dejatest"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/yakshaverdev/dejatest/releases/download/v0.3.0/dejatest-v0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "6c4316e71d25f155025c935a3b44e369e354da26e15339c94d7eb1ca7d5708a3"
+      url "https://github.com/yakshaverdev/dejatest/releases/download/v0.3.1/dejatest-v0.3.1-aarch64-apple-darwin.tar.gz"
+      sha256 "c89f4335ed363c597f2a7689eb8676cefe2ac4aba333681b4f19f5d85cfe2b8d"
     end
-
     on_intel do
-      url "https://github.com/yakshaverdev/dejatest/releases/download/v0.3.0/dejatest-v0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "abd1109111f4bbd950e376f0d1a23fce28ced79d589a5e1dab49a63cd63b2cf0"
+      url "https://github.com/yakshaverdev/dejatest/releases/download/v0.3.1/dejatest-v0.3.1-x86_64-apple-darwin.tar.gz"
+      sha256 "f72543719d423e9a7a5d3b6ecb7adede1a2fe9a9ce7e68fb333ad82029b9802c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yakshaverdev/dejatest/releases/download/v0.3.0/dejatest-v0.3.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "84b6d712e0978472b0d30f9306fd4572922dd7f15a6c55a667353c182011a802"
+      url "https://github.com/yakshaverdev/dejatest/releases/download/v0.3.1/dejatest-v0.3.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "18027711e8f423830d97e413c7ba36c1e7e5f4bf4176cc1e1c9aa4987fe152d4"
     end
-
     on_intel do
-      url "https://github.com/yakshaverdev/dejatest/releases/download/v0.3.0/dejatest-v0.3.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b691aae443276c3ec4b5520db7041faee65304bf256c1bb29dc221e6d9df8486"
+      url "https://github.com/yakshaverdev/dejatest/releases/download/v0.3.1/dejatest-v0.3.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4d6f0ea2d908d42e392b0cfbf824f9c87ee83ae2eb95566dc1426a96e77b0488"
     end
   end
 
@@ -33,6 +31,6 @@ class Dejatest < Formula
   end
 
   test do
-    assert_match "dejatest #{version}", shell_output("#{bin}/dejatest --version")
+    assert_match version.to_s, shell_output("#{bin}/dejatest --version")
   end
 end
