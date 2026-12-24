@@ -1,28 +1,28 @@
 class Dejatest < Formula
   desc "Skip test runs that already happened on identical code"
   homepage "https://github.com/yakshaverdev/dejatest"
-  version "0.3.1"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/yakshaverdev/dejatest/releases/download/v0.3.1/dejatest-v0.3.1-aarch64-apple-darwin.tar.gz"
-      sha256 "c89f4335ed363c597f2a7689eb8676cefe2ac4aba333681b4f19f5d85cfe2b8d"
+      url "https://github.com/yakshaverdev/dejatest/releases/download/v0.4.0/dejatest-v0.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "34ce8142033a50de51b9d67dee96d7d693bbf391049500c792097cdeee4ae8a3"
     end
     on_intel do
-      url "https://github.com/yakshaverdev/dejatest/releases/download/v0.3.1/dejatest-v0.3.1-x86_64-apple-darwin.tar.gz"
-      sha256 "f72543719d423e9a7a5d3b6ecb7adede1a2fe9a9ce7e68fb333ad82029b9802c"
+      url "https://github.com/yakshaverdev/dejatest/releases/download/v0.4.0/dejatest-v0.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "54a34f0694393476280af235c2522251c0a182e80b6c6cdc1a40bfacc68f145f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yakshaverdev/dejatest/releases/download/v0.3.1/dejatest-v0.3.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "18027711e8f423830d97e413c7ba36c1e7e5f4bf4176cc1e1c9aa4987fe152d4"
+      url "https://github.com/yakshaverdev/dejatest/releases/download/v0.4.0/dejatest-v0.4.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3d02885ee44546274f22bcfbbc71d45a9eda95f0ed2f1d2faaf2c7e2f88b6b65"
     end
     on_intel do
-      url "https://github.com/yakshaverdev/dejatest/releases/download/v0.3.1/dejatest-v0.3.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4d6f0ea2d908d42e392b0cfbf824f9c87ee83ae2eb95566dc1426a96e77b0488"
+      url "https://github.com/yakshaverdev/dejatest/releases/download/v0.4.0/dejatest-v0.4.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "814974435fa4e9b9a12017a3e0ab996c5ea9e5bc94cabb51656c671075b56e4a"
     end
   end
 
