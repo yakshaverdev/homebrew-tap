@@ -1,28 +1,28 @@
 class Helyx < Formula
   desc "Standalone CLI for creating and managing Helyx products"
   homepage "https://github.com/yakshaverdev/helyx"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/yakshaverdev/helyx/releases/download/v0.1.0/helyx-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "505c507978af038d89d0a8d900d8d23a0df4c7b51e002e17d1e768e1121d2ff0"
+      url "https://github.com/yakshaverdev/helyx/releases/download/v0.1.1/helyx-v0.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "60f201209e4ad724c71f62d6411870deaa6bc287fd5b51fe4f3d5698227fdb5c"
     end
     on_intel do
-      url "https://github.com/yakshaverdev/helyx/releases/download/v0.1.0/helyx-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "86b75d2ef0caee25a32852aef71f91e8125e7e9381507e42949cf043994aaa13"
+      url "https://github.com/yakshaverdev/helyx/releases/download/v0.1.1/helyx-v0.1.1-x86_64-apple-darwin.tar.gz"
+      sha256 "b020b44209a1df0a15ab6e74191db4da8f9d4fec344ec5449a73577128da0aa7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yakshaverdev/helyx/releases/download/v0.1.0/helyx-v0.1.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "5160fd473caa1e55eb0ae564e33177482fdae677d828170d9ad06f64cb190d57"
+      url "https://github.com/yakshaverdev/helyx/releases/download/v0.1.1/helyx-v0.1.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "57f934415976cb5c231b1551bc0a5533bc86fac8c32a2e8fcfd83a9e99d7e72f"
     end
     on_intel do
-      url "https://github.com/yakshaverdev/helyx/releases/download/v0.1.0/helyx-v0.1.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "07c3a00ab20696498d8bef92902cbc6bf8934a7a67bfbb688da6fe4f83c90291"
+      url "https://github.com/yakshaverdev/helyx/releases/download/v0.1.1/helyx-v0.1.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "ea29211d8793aede3cc1d249b03de9581334326c5c030e8c000950e3dc22241e"
     end
   end
 
